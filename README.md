@@ -74,7 +74,7 @@ lib/
 
 ## 📸 Screenshots
 
-<img src="screenshots/calculator_screen.jpeg"
+<img src="screenshots/calculator_screen.png"
      alt="Calculator Screen"
      width="200"/>
 
